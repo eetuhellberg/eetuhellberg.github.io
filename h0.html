@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>h0</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #24292e;
+    }
+    pre {
+      background-color: #f6f8fa;
+      padding: 16px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-family: Consolas, "Courier New", monospace;
+    }
+    code { font-family: Consolas, "Courier New", monospace; }
+    a { color: #0366d6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <p><a href="index.html">&larr; Back to All Reports</a></p>
+
+  <h1>h0</h1>
+
+  <h2>Terminal Execution</h2>
+  <pre><code>gcc -o testi test.c
+testi.exe
+Hello, World!
+C:\msys64\usr\bin\file.exe testi.exe
+testi.exe: PE32+ executable for MS Windows 5.02 (console), x86-64, 19 sections</code></pre>
+
+  <p>The file was written in C, compiled, and analyzed using the commands shown above.</p>
+
+  <h2>Source Code</h2>
+  <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello, World!");
+    return 0;
+}</code></pre>
+
+</body>
+</html>
